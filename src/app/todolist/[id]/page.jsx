@@ -13,7 +13,7 @@ const TodoListIdPage = () => {
   useEffect(() => {
     const fetchTodoItem = async () => {
       const res = await fetch(`http://localhost:4000/todos/${id}`);
-      const data = res.json();
+      const data = await res.json();
       setTodo(data);
     };
 
