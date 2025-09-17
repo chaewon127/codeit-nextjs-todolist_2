@@ -71,7 +71,7 @@ const TodoListPage = () => {
 
   //검색
   const filteredTodos = todos.filter((t) => {
-    t.title.toLowerCase().includes(search.toLowerCase());
+    return t.title.toLowerCase().includes(search.toLowerCase());
   });
 
   //정렬
