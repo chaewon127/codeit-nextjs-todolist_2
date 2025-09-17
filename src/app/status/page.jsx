@@ -17,7 +17,7 @@ const statusPage = async () => {
 
   //각 목록 개수 계산
   const completedCount = todos.filter((t) => t.isCompleted).length;
-  const havetoCount = todos.lenght - completedCount.lenght;
+  const havetoCount = todos.length - completedCount;
 
   return (
     <div>
